@@ -1,0 +1,42 @@
+import { Image, StyleSheet, Text, View, Button } from 'react-native';
+
+import {useState} from 'react'
+
+
+
+export default function App() {
+  let [number, setNumber] = useState(0);
+
+  const aleatoriedade = () => {
+    const aleat = Math.floor(Math.random() * 20) + 1;
+    setNumber(aleat)
+  }
+  Math.floor(Math.random)
+  return (
+    <View style={styles.container}>
+        
+      <Button title="ROLAR DADO" onPress={aleatoriedade}> </Button>
+    
+ 
+        <Text style={styles.numero}> {number} </Text>
+
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    backgroundColor: 'limegreen',
+    padding: 8,
+  },
+  numero: {
+   fontWeight: 500,
+   fontSize: 100,
+   alignSelf: 'center',
+   fontFamily: 'sans Serif',
+   backgroundColor: 'purple',
+   marginTop: 12
+  }
+});
